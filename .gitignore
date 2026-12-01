@@ -1,3 +1,6 @@
 .vscode/
 .pixi/
 pixi.lock
+*.mod
+*.out
+main
